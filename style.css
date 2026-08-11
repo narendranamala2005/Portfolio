@@ -929,6 +929,21 @@ section {
     color: var(--accent-2);
     border: 1px solid var(--glass-border);
 }
+.contact-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    color: var(--accent-2);
+}
+
+.contact-links li:hover i {
+    color: var(--text-main);
+    transform: scale(1.05);
+    transition: 0.3s;
+}
 
 .contact-form-wrapper {
     flex: 1;
